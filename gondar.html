@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gondar - Discover Ethiopia</title>
+  <!-- Link to the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- HEADER with the 5 navigation links (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Discover Ethiopia</a>
+    <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Ethiopia</a>
+      <a href="destinations.html" class="active">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+<main>
+    <section class="gond">
+      <p class="label">Amhara Region</p>
+      <h1>Gondar</h1>
+      <p>The Camelot of Africa, with 17th-century royal castles and painted churches.</p>
+    </section>
+    <div class="flag-stripe"></div>
+
+    <section class="section">
+      <p><a class="back" href="destinations.html">&larr; Back to destinations</a></p>
+      <div class="two-columns">
+
+        <!-- Left side: the text -->
+        <div>
+          <h2>About Gondar</h2>
+        <p>Emperor Fasilides founded Gondar in 1636 and it was the capital for about 200 years. The royal enclosure Fasil Ghebbi has castles that mix Ethiopian, Portuguese and Indian styles.</p>
+        <p>The church Debre Berhan Selassie is known for its ceiling covered with painted angel faces. Every January the Timket water festival is held at Fasilides' Bath.</p>
+          <h3>Highlights</h3>
+          <ul>
+          <li>Fasil Ghebbi royal enclosure</li>
+          <li>Debre Berhan Selassie church</li>
+          <li>Fasilides' Bath during Timket</li>
+          <li>Starting point for the Simien Mountains</li>
+          </ul>
+          <h3>Visitor information</h3>
+          <p><strong>Best time to visit:</strong> October to March. Timket (January 19) is spectacular.</p>
+          <p><strong>How to get there:</strong> Flights from Addis Ababa, or about 3 hours by road from Bahir Dar.</p>
+          <p><strong>Travel tip:</strong> One ticket usually covers the whole royal enclosure.</p>
+        </div>
+
+        <!-- Right side: the map (Google Maps embed, needs internet) -->
+        <div>
+          <h3>Map</h3>
+          <iframe title="Map of Gondar" width="100%" height="380" loading="lazy"
+            src="https://maps.google.com/maps?q=12.6030,37.4521&z=13&output=embed"></iframe>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p> 2026 Ethiopian Tourism.All rights reserved.</p>
+  </footer>
+
+  <a class="to-top" href="#top">Top</a>
+
+  <!-- Link to the external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

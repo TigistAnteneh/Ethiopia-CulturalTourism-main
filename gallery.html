@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery - Discover Ethiopia</title>
+  <!-- Link to the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- HEADER with the 5 navigation links (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Discover Ethiopia</a>
+    <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Ethiopia</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+<main>
+    <section class="smal">
+      <p class="label">Gallery</p>
+      <h1>Ethiopia in pictures</h1>
+      <p>The colored boxes are placeholders. See the note in the code to add real photos.</p>
+    </section>
+   
+
+    <section class="section">
+      <!-- To use a real photo, replace a line like
+           <div class="photo lalibela"></div>
+           with
+           <img src="images/lalibela.jpg" alt="Lalibela church">
+           (put your pictures in a folder named images) -->
+      <div class="gallery">
+        <div class="figure"><div class="photo lalibela"><img src="lalibel.jpg" class="photo"></div><p>Rock-hewn churches of Lalibela</p></div>
+        <div class="figure"><div class="photo axum"><img src="castl.jpg" class="photo"></div><p>Obelisks of Axum</p></div>
+        <div class="figure"><div class="photo gondar"><img src="gonder.jpg" class="photo"></div><p>Royal castles of Gondar</p></div>
+        <div class="figure"><div class="photo simien"><img src="semen.jpg" class="photo"></div><p>Simien Mountains</p></div>
+        <div class="figure"><div class="photo tana"><img src="tana.jpg" class="photo"></div><p>Island monasteries of Lake Tana</p></div>
+        <div class="figure"><div class="photo harar"><img src="jegol.jpg" class="photo"></div><p>Alleys of Harar</p></div>
+        <div class="figure"><div class="photo omo"><img src="omo.jpg" class="photo"></div><p>Lower Omo Valley</p></div>
+        <div class="figure"><div class="photo danakil"><img src="denakil.jpg" class="photo"></div><p>Danakil Depression</p></div>
+        <div class="figure"><div class="photo coffee"><img src="coffe.jpg" class="photo"></div><p>Coffee ceremony</p></div>
+        <div class="figure"><div class="photo timket"><img src="timket.jpg" class="photo"></div><p>Timket festival</p></div>
+        <div class="figure"><div class="photo injera"><img src="ingera.jpg" class="photo"></div><p>Injera and stews</p></div>
+        <div class="figure"><div class="photo dance"><img src="dance.jpg" class="photo"></div><p>Eskista dance</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p> 2026 Ethiopian Tourism.All rights reserved.</p>
+  </footer>
+
+  <a class="to-top" href="#top">Top</a>
+
+  <!-- Link to the external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

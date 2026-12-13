@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Discover Ethiopia</title>
+  <!-- Link to the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- HEADER with the 5 navigation links (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Discover Ethiopia</a>
+    <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Ethiopia</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+<main>
+    <section class="hero small">
+      <p class="label">Contact</p>
+      <h1>Plan your visit</h1>
+      <p>Estimate a rough budget, then send us your questions.</p>
+    </section>
+    
+
+    <section class="section">
+      <div class="two-columns">
+
+        <div>
+          <h2>Trip budget estimator</h2>
+          <label for="days">Number of days</label>
+          <input type="number" id="days" value="7" min="1" max="30">
+
+          <label for="style">Travel style</label>
+          <select id="style">
+            <option value="40">Budget ($40 per day)</option>
+            <option value="90">Comfort ($90 per day)</option>
+            <option value="180">Premium ($180 per day)</option>
+          </select>
+
+          <button class="btn" onclick="calculateCost()">Estimate cost</button>
+          <p id="result" class="result"></p>
+          <p class="note">Rough estimates for a class project, not real prices.</p>
+
+          <h3>Contact details</h3>
+          <p>Email: info@discoverethiopia.example<br>Phone: +251 900 000 000<br>Address: Bahir Dar, Ethiopia</p>
+        </div>
+
+        <div>
+          <h2>Ask a question</h2>
+          <form onsubmit="return checkForm()">
+            <label for="name">Name</label>
+            <input type="text" id="name">
+            <span class="error" id="nameError"></span>
+
+            <label for="email">Email</label>
+            <input type="text" id="email">
+            <span class="error" id="emailError"></span>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5"></textarea>
+            <span class="error" id="messageError"></span>
+
+            <button class="btn" type="submit">Send message</button>
+            <p id="success" class="success"></p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p> 2026 Ethiopian Tourism.All rights reserved.</p>
+  </footer>
+
+  <a class="to-top" href="#top">Top</a>
+
+  <!-- Link to the external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

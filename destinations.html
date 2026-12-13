@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations - Discover Ethiopia</title>
+  <!-- Link to the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- HEADER with the 5 navigation links (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Discover Ethiopia</a>
+    <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Ethiopia</a>
+      <a href="destinations.html" class="active">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+<main>
+    <section class="city">
+      <p class="label">Destinations</p>
+      <h1>Places to visit</h1>
+      <p>Choose a category, then press Learn more to see the story, travel tips and a map.</p>
+    </section>
+    
+
+    <section class="section">
+      <div class="filters">
+        <button class="filter active" onclick="filterCards('all', this)">All</button>
+        <button class="filter" onclick="filterCards('historic', this)">Historic</button>
+        <button class="filter" onclick="filterCards('nature', this)">Nature</button>
+        <button class="filter" onclick="filterCards('living', this)">Living culture</button>
+      </div>
+
+      <div class="cards">
+
+        <div class="card" data-typ="historic">
+          <div class="photo lalibela"><img src="lalibel.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Lalibela</h3>
+            <p class="region">Amhara Region</p>
+            <p>Eleven churches carved downward out of solid rock in the 12th-13th centuries.</p>
+            <a class="btn small" href="lalibela.html">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card" data-type="historic">
+          <div class="photo axum"><img src="castl.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Axum</h3>
+            <p class="region">Tigray Region</p>
+            <p>Capital of the ancient Aksumite kingdom, famous for giant carved stone obelisks.</p>
+            <a class="btn small" href="axum.html">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card" data-type="historic">
+          <div class="photo gondar"><img src="gonder.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Gondar</h3>
+            <p class="region">Amhara Region</p>
+            <p>The Camelot of Africa, with 17th-century royal castles and painted churches.</p>
+            <a class="btn small" href="gondar.html">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card" data-type="nature">
+          <div class="photo simien"><img src="zing.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Simien Mountains</h3>
+            <p class="region">Amhara Region</p>
+            <p>Dramatic cliffs and trekking trails, home to gelada baboons and the Walia ibex.</p>
+            <a class="btn small" href="simien.html">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card" data-type="nature">
+          <div class="photo tana"><img src="tanana.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Lake Tana and Bahir Dar</h3>
+            <p class="region">Amhara Region</p>
+            <p>Source of the Blue Nile, with island monasteries and the Blue Nile Falls.</p>
+            <a class="btn small" href="tana.html">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card" data-type="living">
+          <div class="photo harar"><img src="harermosq.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Harar Jugol</h3>
+            <p class="region">Harari Region</p>
+            <p>A walled city with 82 mosques and a famous tradition of feeding wild hyenas.</p>
+            <a class="btn small" href="harar.html">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card" data-type="nature">
+          <div class="photo omo"><img src="omo.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Lower Omo Valley</h3>
+            <p class="region">Southern Ethiopia</p>
+            <p>Home to many communities with their own clothing, body art and markets.</p>
+            <a class="btn small" href="omo.html">Learn more</a>
+          </div>
+        </div>
+
+        <div class="card" data-type="nature">
+          <div class="photo danakil"><img src="denakil.jpg" class="den"></div>
+          <div class="card-text">
+            <h3>Danakil Depression</h3>
+            <p class="region">Afar Region</p>
+            <p>One of the hottest places on Earth, with colorful sulfur springs and salt flats.</p>
+            <a class="btn small" href="danakil.html">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p> 2026 Ethiopian Tourism.All rights reserved.</p>
+  </footer>
+
+  <a class="to-top" href="#top">Top</a>
+
+  <!-- Link to the external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Ethiopia - Discover Ethiopia</title>
+  <!-- Link to the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- HEADER with the 5 navigation links (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Discover Ethiopia</a>
+    <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Ethiopia</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+<main>
+    <section class="hero small">
+      <p class="label">About Ethiopia</p>
+      <h1>A country with its own calendar, alphabet and coffee</h1>
+      <p>Ethiopia is in the Horn of Africa. Its highlands, ancient kingdoms and many peoples make it one of the most culturally rich countries in the world.</p>
+    </section>
+    
+
+    <section class="section">
+      <h2>Quick facts</h2>
+      <div class="cards">
+        <div class="card"><h3>Capital</h3><p>Addis Ababa, also the headquarters of the African Union.</p></div>
+        <div class="card"><h3>Languages</h3><p>Amharic is the federal working language. Oromo, Tigrinya, Somali and many more are also spoken.</p></div>
+        <div class="card"><h3>Own calendar</h3><p>12 months of 30 days plus a short 13th month called Pagume. It is about 7 to 8 years behind the Gregorian calendar.</p></div>
+        <div class="card"><h3>Own alphabet</h3><p>Ge'ez (fidel) is one of the oldest alphabets still in use.</p></div>
+      </div>
+    </section>
+
+    <section class="section gray">
+      <h2>A short history</h2>
+      <ul class="history">
+        <li><strong>3.2 million years ago:</strong> Lucy (Dinknesh), an early human ancestor, lived in Ethiopia.</li>
+        <li><strong>1st to 8th century:</strong> The Aksumite kingdom builds giant stone obelisks and becomes Christian.</li>
+        <li><strong>12th to 13th century:</strong> The churches of Lalibela are carved from rock.</li>
+        <li><strong>1636:</strong> Emperor Fasilides founds Gondar.</li>
+        <li><strong>1896:</strong> Ethiopia wins the Battle of Adwa against Italy and stays independent.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Festivals</h2>
+      <p>Press a festival name to open or close it.</p>
+      <div class="accordion">
+        <button class="acc-btn" onclick="togglePanel(this)">Timket (Epiphany) - January 19</button>
+        <div class="panel"><p>Celebrates the baptism of Jesus. Colorful processions carry replicas of the Ark of the Covenant (tabots)
+           to the water, and people wear white. Gondar and Lalibela are great places to see it.</p></div>
+
+        <button class="acc-btn" onclick="togglePanel(this)">Meskel - September 27</button>
+        <div class="panel"><p>Marks the finding of the True Cross. A huge bonfire is lit in Meskel Square in Addis Ababa and in towns 
+          across the country.</p></div>
+
+        <button class="acc-btn" onclick="togglePanel(this)">Enkutatash (New Year) - September 11</button>
+        <div class="panel"><p>The Ethiopian New Year comes at the end of the rainy season, when fields are covered with yellow flowers.
+           Families share food and children sing from door to door.</p></div>
+
+        <button class="acc-btn" onclick="togglePanel(this)">Genna (Christmas) - January 7</button>
+        <div class="panel"><p>Celebrated with an all-night church service and white traditional clothes. Lalibela has one of the most 
+          moving services.</p></div>
+
+        <button class="acc-btn" onclick="togglePanel(this)">Irreecha - early October</button>
+        <div class="panel"><p>A thanksgiving festival of the Oromo people held beside lakes and rivers, with songs and traditional clothing.
+           It is celebrated at Lake Hora in Bishoftu.</p></div>
+      </div>
+    </section>
+
+    <section class="section gray">
+      <h2>Traditions to experience</h2>
+      <div class="cards">
+        <div class="card"><h3>Coffee ceremony</h3><p>Coffee began in Ethiopia. Beans are roasted, ground and brewed in front of you, then served in three rounds.</p></div>
+        <div class="card"><h3>Injera and shared meals</h3><p>Sour teff flatbread served with stews. Feeding someone by hand (gursha) shows friendship.</p></div>
+        <div class="card"><h3>Music and dance</h3><p>Each region has its own rhythm, from the shoulder dance Eskista to the masenqo and krar instruments.</p></div>
+        <div class="card"><h3>Respectful travel</h3><p>Remove shoes in churches, dress modestly and ask before photographing people.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p> 2026 Ethiopian Tourism.All rights reserved.</p>
+  </footer>
+
+  <a class="to-top" href="#top">Top</a>
+
+  <!-- Link to the external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
